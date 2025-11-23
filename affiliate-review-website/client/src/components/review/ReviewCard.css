@@ -1,0 +1,209 @@
+.review-card {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-light);
+}
+
+.review-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--space-md);
+    gap: var(--space-md);
+}
+
+.review-card-user {
+    display: flex;
+    gap: var(--space-md);
+    flex: 1;
+}
+
+.review-card-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review-card-user-info {
+    flex: 1;
+}
+
+.review-card-user-name {
+    font-weight: var(--weight-semibold);
+    font-size: var(--text-lg);
+    margin-bottom: var(--space-xs);
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+}
+
+.review-card-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px var(--space-sm);
+    border-radius: var(--radius-sm);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-bold);
+}
+
+.review-card-expert {
+    background-color: var(--secondary);
+    color: var(--white);
+}
+
+.review-card-verified {
+    background-color: var(--success);
+    color: var(--white);
+}
+
+.review-card-date {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+}
+
+.review-card-content {
+    margin-bottom: var(--space-md);
+}
+
+.review-card-title {
+    font-size: var(--text-xl);
+    font-weight: var(--weight-semibold);
+    margin-bottom: var(--space-sm);
+    color: var(--text-primary);
+}
+
+.review-card-text {
+    line-height: var(--leading-relaxed);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-md);
+}
+
+.review-card-pros-cons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.review-card-pros h4,
+.review-card-cons h4 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: var(--text-base);
+    margin-bottom: var(--space-sm);
+}
+
+.icon-pros {
+    color: var(--success);
+}
+
+.icon-cons {
+    color: var(--danger);
+}
+
+.review-card-pros ul,
+.review-card-cons ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.review-card-pros li,
+.review-card-cons li {
+    padding-left: var(--space-lg);
+    position: relative;
+    margin-bottom: var(--space-xs);
+    font-size: var(--text-sm);
+}
+
+.review-card-pros li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--success);
+}
+
+.review-card-cons li::before {
+    content: '✗';
+    position: absolute;
+    left: 0;
+    color: var(--danger);
+}
+
+.review-card-images {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+}
+
+.review-card-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: var(--transition-base);
+}
+
+.review-card-image:hover {
+    transform: scale(1.05);
+    box-shadow: var(--shadow-lg);
+}
+
+.review-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--border-light);
+}
+
+.review-card-helpful {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.review-card-helpful-label {
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+}
+
+.review-card-vote-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-xs) var(--space-md);
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-md);
+    background-color: var(--white);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: var(--transition-base);
+    font-size: var(--text-sm);
+}
+
+.review-card-vote-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    background-color: rgba(26, 125, 255, 0.05);
+}
+
+.review-card-vote-btn.active {
+    border-color: var(--primary);
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+@media (max-width: 768px) {
+    .review-card-header {
+        flex-direction: column;
+    }
+}

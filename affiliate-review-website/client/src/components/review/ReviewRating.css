@@ -1,0 +1,103 @@
+.review-rating {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    box-shadow: var(--shadow-md);
+    margin-bottom: var(--space-xl);
+}
+
+.review-rating-summary {
+    text-align: center;
+    padding-bottom: var(--space-xl);
+    border-bottom: 1px solid var(--border-light);
+    margin-bottom: var(--space-xl);
+}
+
+.review-rating-score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.review-rating-number {
+    font-size: var(--text-6xl);
+    font-weight: var(--weight-bold);
+    color: var(--primary);
+    line-height: 1;
+}
+
+.review-rating-total {
+    font-size: var(--text-base);
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.review-rating-breakdown-title {
+    font-size: var(--text-lg);
+    font-weight: var(--weight-semibold);
+    margin-bottom: var(--space-lg);
+    color: var(--text-primary);
+}
+
+.review-rating-bar-row {
+    display: grid;
+    grid-template-columns: 50px 1fr 50px 60px;
+    align-items: center;
+    gap: var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.review-rating-bar-label {
+    font-weight: var(--weight-semibold);
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+.star-icon {
+    color: var(--star-filled);
+}
+
+.review-rating-bar-wrapper {
+    flex: 1;
+}
+
+.review-rating-bar-bg {
+    width: 100%;
+    height: 12px;
+    background-color: var(--gray-200);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.review-rating-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+    border-radius: var(--radius-full);
+    transition: width 0.5s ease-out;
+}
+
+.review-rating-bar-percentage {
+    font-weight: var(--weight-medium);
+    color: var(--text-secondary);
+    text-align: right;
+    min-width: 40px;
+}
+
+.review-rating-bar-count {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    .review-rating-bar-row {
+        grid-template-columns: 40px 1fr 45px;
+    }
+
+    .review-rating-bar-count {
+        display: none;
+    }
+}

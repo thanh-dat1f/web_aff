@@ -1,0 +1,35 @@
+{
+    "name": "affiliate-review-api-tests",
+    "version": "1.0.0",
+    "scripts": {
+        "test": "jest --verbose --coverage",
+        "test:watch": "jest --watch",
+        "test:integration": "jest --testPathPattern=integration --runInBand",
+        "test:unit": "jest --testPathPattern=models|utils",
+        "test:coverage": "jest --coverage --coverageDirectory=coverage"
+    },
+    "jest": {
+        "testEnvironment": "node",
+        "coveragePathIgnorePatterns": [
+            "/node_modules/"
+        ],
+        "testMatch": [
+            "**/__tests__/**/*.js",
+            "**/?(*.)+(spec|test).js"
+        ],
+        "collectCoverageFrom": [
+            "**/*.{js,jsx}",
+            "!**/node_modules/**",
+            "!**/coverage/**",
+            "!**/tests/**"
+        ],
+        "setupFilesAfterEnv": [
+            "<rootDir>/tests/setup.js"
+        ]
+    },
+    "devDependencies": {
+        "jest": "^29.5.0",
+        "supertest": "^6.3.3",
+        "@types/jest": "^29.5.0"
+    }
+}

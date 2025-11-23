@@ -1,0 +1,76 @@
+.deal-banner {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    padding: var(--space-2xl) var(--space-xl);
+    border-radius: var(--radius-2xl);
+    margin: var(--space-2xl) 0;
+}
+
+.deal-banner-header {
+    text-align: center;
+    margin-bottom: var(--space-2xl);
+}
+
+.deal-banner-title {
+    font-size: var(--text-4xl);
+    font-weight: var(--weight-extrabold);
+    color: var(--white);
+    margin-bottom: var(--space-sm);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.deal-banner-subtitle {
+    font-size: var(--text-lg);
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+}
+
+.deal-banner-slider {
+    padding-bottom: var(--space-2xl);
+}
+
+.deal-banner-slider .swiper-pagination-bullet {
+    background-color: var(--white);
+    opacity: 0.5;
+    width: 12px;
+    height: 12px;
+}
+
+.deal-banner-slider .swiper-pagination-bullet-active {
+    opacity: 1;
+    background-color: var(--accent);
+}
+
+.deal-banner-slider .swiper-button-prev,
+.deal-banner-slider .swiper-button-next {
+    color: var(--white);
+    background-color: rgba(0, 0, 0, 0.3);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    transition: var(--transition-base);
+}
+
+.deal-banner-slider .swiper-button-prev:hover,
+.deal-banner-slider .swiper-button-next:hover {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.deal-banner-slider .swiper-button-prev::after,
+.deal-banner-slider .swiper-button-next::after {
+    font-size: var(--text-lg);
+}
+
+@media (max-width: 768px) {
+    .deal-banner {
+        padding: var(--space-xl) var(--space-md);
+    }
+
+    .deal-banner-title {
+        font-size: var(--text-3xl);
+    }
+
+    .deal-banner-slider .swiper-button-prev,
+    .deal-banner-slider .swiper-button-next {
+        display: none;
+    }
+}

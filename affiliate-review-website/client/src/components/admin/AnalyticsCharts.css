@@ -1,0 +1,28 @@
+.analytics-chart {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    box-shadow: var(--shadow-md);
+    height: 400px;
+    margin-bottom: var(--space-lg);
+}
+
+.analytics-chart canvas {
+    max-height: 350px;
+}
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: var(--space-lg);
+}
+
+@media (max-width: 768px) {
+    .analytics-chart {
+        height: 300px;
+    }
+
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+}

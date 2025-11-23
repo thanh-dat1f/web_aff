@@ -1,0 +1,24 @@
+.virtual-list-container {
+    position: relative;
+    overflow-y: auto;
+    overflow-x: hidden;
+    will-change: scroll-position;
+    -webkit-overflow-scrolling: touch;
+}
+
+.virtual-list-spacer {
+    position: relative;
+    width: 100%;
+}
+
+.virtual-list-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    will-change: transform;
+}
+
+.virtual-list-item {
+    overflow: hidden;
+}

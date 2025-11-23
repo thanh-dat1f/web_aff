@@ -1,0 +1,166 @@
+.product-comparison {
+    padding: var(--space-xl);
+}
+
+.comparison-empty {
+    text-align: center;
+    padding: var(--space-4xl);
+    color: var(--text-secondary);
+}
+
+.comparison-table-wrapper {
+    overflow-x: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+    min-width: 600px;
+}
+
+.comparison-header-cell {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: var(--space-lg);
+    text-align: left;
+    font-weight: var(--weight-bold);
+    position: sticky;
+    left: 0;
+    z-index: 2;
+}
+
+.comparison-product-header {
+    padding: var(--space-lg);
+    text-align: center;
+    background-color: var(--bg-secondary);
+    min-width: 250px;
+}
+
+.comparison-product-image {
+    width: 100%;
+    max-width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-md);
+}
+
+.comparison-product-name {
+    font-size: var(--text-lg);
+    margin: 0;
+}
+
+.comparison-section-header {
+    background-color: var(--bg-tertiary);
+    font-size: var(--text-lg);
+}
+
+.comparison-section-header td {
+    padding: var(--space-md) var(--space-lg);
+}
+
+.comparison-row {
+    border-bottom: 1px solid var(--border-light);
+}
+
+.comparison-row:hover {
+    background-color: var(--bg-secondary);
+}
+
+.comparison-row-different {
+    background-color: rgba(255, 148, 25, 0.05);
+}
+
+.comparison-row-different:hover {
+    background-color: rgba(255, 148, 25, 0.1);
+}
+
+.comparison-label {
+    padding: var(--space-md) var(--space-lg);
+    font-weight: var(--weight-semibold);
+    background-color: var(--bg-secondary);
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    min-width: 150px;
+}
+
+.comparison-value {
+    padding: var(--space-md) var(--space-lg);
+    text-align: center;
+    vertical-align: top;
+}
+
+.comparison-price {
+    font-size: var(--text-xl);
+    font-weight: var(--weight-bold);
+    color: var(--primary);
+}
+
+.comparison-review-count {
+    display: block;
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    margin-top: var(--space-xs);
+}
+
+.comparison-expert-score {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-md);
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    color: var(--white);
+    border-radius: var(--radius-md);
+    font-weight: var(--weight-bold);
+}
+
+.comparison-na {
+    color: var(--text-muted);
+    font-size: var(--text-lg);
+}
+
+.comparison-list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin: 0;
+}
+
+.comparison-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-sm);
+    font-size: var(--text-sm);
+}
+
+.comparison-pros .icon-pros {
+    color: var(--success);
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.comparison-cons .icon-cons {
+    color: var(--danger);
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .comparison-table-wrapper {
+        max-width: 100vw;
+        margin: 0 calc(-1 * var(--space-lg));
+    }
+
+    .comparison-product-header {
+        min-width: 200px;
+    }
+
+    .comparison-product-image {
+        max-width: 100px;
+        height: 100px;
+    }
+}
